@@ -1,0 +1,7 @@
+{
+  "input_file": "data/input.xlsx",
+  "output_dir": "output",
+  "group_column": "Категорія",
+  "second_column": "Місто",
+  "top_n": 5
+}
